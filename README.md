@@ -8,7 +8,7 @@ This repository is the **interactive web prototype**. The headless engine (Pytho
 
 ## Try it
 
-- **Online:** turn on GitHub Pages (*Settings → Pages → Deploy from a branch → `main` / root*) and open `https://<your-username>.github.io/<repo-name>/`.
+- **Online:** turn on GitHub Pages (*Settings → Pages → Deploy from a branch → `main` / root*) and open `https://<varsha-m2006>.github.io/<EcoParallax-Prototype>/`.
 - **Locally:** open `index.html` in a browser. There is no build step and no server.
 
 ## What to try
